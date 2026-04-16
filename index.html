@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarjeta de Cumpleaños</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&display=swap" rel="stylesheet">
+    <style>
+        .font-comic { font-family: 'Comic Neue', 'Comic Sans MS', cursive, sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50 flex items-center justify-center min-h-screen p-4">
+
+<div class="max-w-md w-full mx-auto bg-white shadow-2xl rounded-3xl overflow-hidden font-sans border border-gray-100">
+  
+  <!-- Header Section -->
+  <div class="bg-pink-100 p-8 relative">
+    <div class="flex items-center justify-between">
+      <div class="max-w-[180px]">
+        <h1 class="text-4xl font-bold text-pink-600 leading-tight tracking-tight font-comic">
+          ¡Feliz<br>Cumpleaños!
+        </h1>
+      </div>
+      <div class="relative">
+        <div class="w-16 h-16 rounded-full border-2 border-white shadow-md overflow-hidden bg-gray-200">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=128&h=128&q=80" alt="Profile" class="w-full h-full object-cover">
+        </div>
+        <div class="absolute -bottom-1 -right-1 bg-white p-1 rounded-full shadow-sm text-xs">🎉</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Special Message Area -->
+  <div class="p-6 flex gap-4 mt-2">
+    <div class="flex-grow">
+      <h2 class="text-sm font-bold text-gray-800 uppercase tracking-widest mb-1">Un Mensaje Especial</h2>
+      <p class="text-gray-600 text-sm leading-relaxed">
+        Que este día esté lleno de magia y felicidad. Eres una persona especial y te mereces lo mejor del mundo hoy y siempre.
+      </p>
+    </div>
+    <div class="flex-shrink-0 bg-slate-900 text-white rounded-xl p-3 h-16 w-16 flex flex-col items-center justify-center shadow-lg">
+      <span class="text-xl font-bold leading-none">25</span>
+      <span class="text-[10px] uppercase font-semibold">Abr</span>
+    </div>
+  </div>
+
+  <!-- Messages from Loved Ones Section -->
+  <div class="px-6 py-4">
+    <h3 class="text-sm font-bold text-gray-800 mb-4 px-1">Mensajes de las Personas Queridas</h3>
+    <div class="grid grid-cols-2 gap-3">
+      <!-- Yellow Note -->
+      <div class="bg-yellow-50 p-4 rounded-2xl shadow-sm border border-yellow-100 transform -rotate-1 hover:rotate-0 transition-transform duration-200">
+        <p class="text-xs text-yellow-800 leading-normal">
+          ¡Feliz cumple! Que lo pases muy bien en tu día.
+        </p>
+      </div>
+      <!-- Pink Note -->
+      <div class="bg-pink-50 p-4 rounded-2xl shadow-sm border border-pink-100 transform rotate-1 hover:rotate-0 transition-transform duration-200">
+        <p class="text-xs text-pink-800 leading-normal">
+          Te quiero mucho, eres la mejor amiga del mundo.
+        </p>
+      </div>
+      <!-- Cyan Note -->
+      <div class="bg-cyan-50 p-4 rounded-2xl shadow-sm border border-cyan-100 transform rotate-1 hover:rotate-0 transition-transform duration-200">
+        <p class="text-xs text-cyan-800 leading-normal">
+          Mis mejores deseos en tu día especial hoy.
+        </p>
+      </div>
+      <!-- Purple Note -->
+      <div class="bg-purple-50 p-4 rounded-2xl shadow-sm border border-purple-100 transform -rotate-1 hover:rotate-0 transition-transform duration-200">
+        <p class="text-xs text-purple-800 leading-normal">
+          ¡A por muchos más éxitos y felicidad!
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Capturing Moments Section -->
+  <div class="px-6 py-6 border-t border-gray-50">
+    <h3 class="text-sm font-bold text-gray-800 mb-4 px-1">Capturando Momentos</h3>
+    <div class="flex gap-3 overflow-x-auto pb-2 scrollbar-hide">
+      <div class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg overflow-hidden border-2 border-white shadow-sm">
+        <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=150&q=80" class="w-full h-full object-cover">
+      </div>
+      <div class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg overflow-hidden border-2 border-white shadow-sm">
+        <img src="https://images.unsplash.com/photo-1543157145-f78c636d023d?auto=format&fit=crop&w=150&q=80" class="w-full h-full object-cover">
+      </div>
+      <div class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg overflow-hidden border-2 border-white shadow-sm">
+        <img src="https://images.unsplash.com/photo-1518131681197-46430ebf2393?auto=format&fit=crop&w=150&q=80" class="w-full h-full object-cover">
+      </div>
+      <div class="flex-shrink-0 w-24 h-24 bg-gray-100 rounded-lg overflow-hidden border-2 border-white shadow-sm">
+        <img src="https://images.unsplash.com/photo-1530103862676-de8892ebeea6?auto=format&fit=crop&w=150&q=80" class="w-full h-full object-cover">
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Section -->
+  <div class="p-8 pt-4 flex flex-col items-center gap-3">
+    <p class="text-sm text-gray-400 font-medium tracking-wide">Cierra tus ojos...</p>
+    <button class="w-full py-4 bg-pink-500 hover:bg-pink-600 text-white font-bold rounded-2xl shadow-lg shadow-pink-200 transition-all active:scale-95 duration-200">
+      Pide un deseo ✨
+    </button>
+  </div>
+</div>
+
+</body>
+</html>
